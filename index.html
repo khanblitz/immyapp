@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AloCrew – Soaring past kids and teen alopecia</title>
+  <meta name="description" content="AloCrew helps kids and teens living with alopecia learn, find local support, get financial help, and connect with others who get it.">
+  <meta name="theme-color" content="#6c4ee3">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a href="#/home" class="brand" aria-label="AloCrew home">
+      <img src="assets/icon.svg" alt="" width="36" height="36">
+      <span class="brand-text"><span class="brand-name notr">AloCrew</span><span class="brand-tag">Soaring past kids and teen alopecia</span></span>
+    </a>
+    <div class="topbar-actions">
+      <button id="langToggle" class="mode-toggle notr" title="Language / Idioma"></button>
+      <button id="modeToggle" class="mode-toggle" aria-live="polite" title="Switch reading level"></button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/home" data-tab="home"><span class="ti" aria-hidden="true">🏠</span><span>Home</span></a>
+    <a href="#/learn" data-tab="learn"><span class="ti" aria-hidden="true">📚</span><span>Learn</span></a>
+    <a href="#/journey" data-tab="journey"><span class="ti" aria-hidden="true">🧭</span><span>Journey</span></a>
+    <a href="#/help" data-tab="help"><span class="ti" aria-hidden="true">📍</span><span>Help</span></a>
+    <a href="#/community" data-tab="community"><span class="ti" aria-hidden="true">💬</span><span>Community</span></a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/content.js"></script>
+  <script src="js/data/states.js"></script>
+  <script src="js/data/money.js"></script>
+  <script src="js/safety.js"></script>
+  <script src="js/community.js"></script>
+  <script src="js/data/schools.js"></script>
+  <script src="js/data/doctors.js"></script>
+  <script src="js/data/letters.js"></script>
+  <script src="js/i18n/es-data.js"></script>
+  <script src="js/i18n/es-data-help.js"></script>
+  <script src="js/i18n/es-ui.js"></script>
+  <script src="js/i18n/i18n.js"></script>
+  <script src="js/tracker.js"></script>
+  <script src="js/views/schools.js"></script>
+  <script src="js/views/doctors.js"></script>
+  <script src="js/views/letters.js"></script>
+  <script src="js/views/tracker.js"></script>
+  <script src="js/views/partners.js"></script>
+  <script src="js/views/moderation.js"></script>
+  <script src="js/views/story-editor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

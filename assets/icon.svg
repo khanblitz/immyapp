@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>AloCrew</title>
+  <defs>
+    <linearGradient id="ac-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c4ee3"/>
+      <stop offset=".6" stop-color="#a35cf0"/>
+      <stop offset="1" stop-color="#ff7aa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#ac-bg)"/>
+
+  <!-- clouds -->
+  <g fill="#fff" fill-opacity=".28">
+    <circle cx="22" cy="36" r="7"/><circle cx="31" cy="32" r="9"/><circle cx="40" cy="37" r="6"/>
+    <circle cx="96" cy="100" r="6"/><circle cx="104" cy="96" r="8"/><circle cx="112" cy="101" r="5"/>
+  </g>
+
+  <!-- balloon -->
+  <path d="M64 10 C 93 10, 105 33, 99 54 C 95 68, 81 77, 75 83 L53 83 C 47 77, 33 68, 29 54 C 23 33, 35 10, 64 10 Z" fill="#ffc93c"/>
+  <path d="M64 10 C 40 18, 34 50, 46 78 L52 82 C 46 56, 50 28, 64 10 Z M64 10 C 88 18, 94 50, 82 78 L76 82 C 82 56, 78 28, 64 10 Z" fill="#2bd4b0"/>
+  <path d="M64 10 C 54 27, 52 58, 58 83 L70 83 C 76 58, 74 27, 64 10 Z" fill="#ff8fb5"/>
+  <path d="M42 24 C 38 32, 37 40, 38 46" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <rect x="52" y="82" width="24" height="5" rx="2.5" fill="#f08a3c"/>
+
+  <!-- ropes -->
+  <path d="M54 87 L49 99 M74 87 L79 99" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- the crew peeking over the basket -->
+  <g stroke="#fff" stroke-width="1.6">
+    <circle cx="55" cy="99" r="6.5" fill="#ffe3c8"/>
+    <circle cx="73" cy="99" r="6.5" fill="#9a6440"/>
+    <circle cx="64" cy="97" r="7" fill="#d99a6c"/>
+  </g>
+  <g fill="#1d1238">
+    <circle cx="53" cy="98" r="1.1"/><circle cx="57" cy="98" r="1.1"/>
+    <circle cx="62" cy="95.8" r="1.2"/><circle cx="66" cy="95.8" r="1.2"/>
+    <circle cx="71" cy="98" r="1.1"/><circle cx="75" cy="98" r="1.1"/>
+  </g>
+  <g fill="none" stroke="#1d1238" stroke-width="1.2" stroke-linecap="round">
+    <path d="M62.2 99.4 q1.8 1.6 3.6 0"/>
+  </g>
+
+  <!-- basket -->
+  <rect x="45" y="101" width="38" height="17" rx="4.5" fill="#c8844a"/>
+  <rect x="45" y="101" width="38" height="5" rx="2.5" fill="#e0a466"/>
+  <path d="M54 107 V117 M64 107 V117 M74 107 V117" stroke="#a96a34" stroke-width="1.6"/>
+
+  <!-- sparkle -->
+  <path d="M106 22 l2 5.5 5.5 2-5.5 2-2 5.5-2-5.5-5.5-2 5.5-2z" fill="#fff6c8"/>
+</svg>

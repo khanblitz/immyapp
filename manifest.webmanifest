@@ -1,0 +1,13 @@
+{
+  "name": "AloCrew – Soaring past kids and teen alopecia",
+  "short_name": "AloCrew",
+  "description": "Learn about alopecia, find local support and financial help, and connect with kids and teens who get it.",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8ff",
+  "theme_color": "#6c4ee3",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

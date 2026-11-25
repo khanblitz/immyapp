@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AloCrew Style Templates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Fredoka:wght@500;600;700&family=Lexend:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 40px; background: #ececf1; color: #1b1b22; font-family: system-ui, sans-serif; }
+  header.page { max-width: 1600px; margin: 0 auto 18px; }
+  header.page h1 { margin: 0 0 6px; font-size: 1.5rem; }
+  header.page p { margin: 0; color: #555; max-width: 760px; }
+  .wall { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; max-width: 1600px; margin: 0 auto; }
+  .col h2 { margin: 0 0 2px; font-size: 1.15rem; }
+  .col .why { margin: 0 0 6px; font-size: .88rem; color: #555; }
+  .swatches { display: flex; gap: 6px; margin: 6px 0 4px; }
+  .swatches span { width: 26px; height: 26px; border-radius: 8px; border: 1px solid #0002; }
+  .fonts { font-size: .8rem; color: #666; margin-bottom: 10px; }
+  .phone { width: 100%; max-width: 360px; height: 720px; border-radius: 36px; overflow: hidden; position: relative; border: 8px solid #1b1b22; box-shadow: 0 20px 50px #0003; display: flex; flex-direction: column; }
+  .scroll { flex: 1; overflow: hidden; }
+  .ico { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ---------- shared structure ---------- */
+  .bar { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 10px; }
+  .brand { display: flex; align-items: center; gap: 8px; }
+  .brand img { width: 30px; height: 30px; }
+  .lang { font-size: .75rem; padding: 5px 10px; }
+  .hero { margin: 4px 14px 14px; padding: 20px 18px; position: relative; overflow: hidden; }
+  .hero h3 { margin: 0 0 8px; }
+  .hero > h3, .hero > p, .hero > .btns, .hero > .squiggle { position: relative; z-index: 1; }
+  .t2 .hero h3 { padding-right: 58px; }
+  .t4 .hero h3 { padding-right: 46px; }
+  .hero p { margin: 0 0 14px; font-size: .9rem; }
+  .btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { padding: 9px 14px; font-size: .85rem; display: inline-flex; gap: 6px; align-items: center; }
+  .sec { margin: 0 16px 10px; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 14px 14px; }
+  .tile { padding: 12px; }
+  .tile .ti { width: 36px; height: 36px; display: grid; place-items: center; margin-bottom: 8px; }
+  .tile b { display: block; font-size: .92rem; margin-bottom: 2px; }
+  .tile small { font-size: .74rem; line-height: 1.3; display: block; }
+  .story { margin: 0 14px 14px; padding: 14px; display: flex; gap: 12px; align-items: center; }
+  .story .ti { width: 42px; height: 42px; flex-shrink: 0; display: grid; place-items: center; }
+  .story b { display: block; font-size: .95rem; }
+  .story small { font-size: .76rem; }
+  .nav { display: grid; grid-template-columns: repeat(5, 1fr); padding: 8px 6px 12px; }
+  .nav a { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: .64rem; text-decoration: none; padding: 6px 0; }
+
+  /* ---------- 1. Sunny Skies ---------- */
+  .t1 { background: linear-gradient(#e3f2ff 0, #fff8e8 60%); color: #12355b; font-family: 'Atkinson Hyperlegible', sans-serif; }
+  .t1 h3, .t1 .brand span, .t1 .sec, .t1 .tile b, .t1 .story b { font-family: 'Fredoka', sans-serif; font-weight: 600; }
+  .t1 .brand span { font-size: 1.3rem; color: #12355b; }
+  .t1 .lang { border-radius: 999px; background: #fff; border: 2px solid #12355b22; color: #12355b; }
+  .t1 .hero { background: #3aa0ff; color: #fff; border-radius: 28px 28px 28px 8px; }
+  .t1 .hero h3 { font-size: 1.55rem; line-height: 1.1; }
+  .t1 .hero .cloud { position: absolute; fill: #fff; opacity: .35; }
+  .t1 .btn { border-radius: 999px; border: 0; font-weight: 700; }
+  .t1 .btn.a { background: #ffc531; color: #12355b; }
+  .t1 .btn.b { background: #ffffff33; color: #fff; }
+  .t1 .sec { font-size: 1.05rem; }
+  .t1 .tile { background: #fff; border-radius: 20px; border: 2px solid #12355b10; }
+  .t1 .tile .ti { border-radius: 14px; }
+  .t1 .tile small, .t1 .story small { color: #4b6584; }
+  .t1 .c1 { background: #ffe9a8; color: #b37a00; } .t1 .c2 { background: #ffd8d1; color: #e2492f; }
+  .t1 .c3 { background: #cdeeff; color: #1679d1; } .t1 .c4 { background: #d4f5e4; color: #16915c; }
+  .t1 .story { background: #ff6b57; color: #fff; border-radius: 20px; }
+  .t1 .story small { color: #ffe8e3; }
+  .t1 .story .ti { background: #fff; color: #ff6b57; border-radius: 50%; }
+  .t1 .nav { background: #fff; border-top: 2px solid #12355b10; }
+  .t1 .nav a { color: #7a8ea8; }
+  .t1 .nav a.on { color: #12355b; font-weight: 700; }
+  .t1 .nav a.on .ico { background: #ffc531; border-radius: 999px; padding: 3px; width: 34px; height: 26px; }
+
+  /* ---------- 2. Sticker Club ---------- */
+  .t2 { background: #fff4e0; color: #111; font-family: 'Lexend', sans-serif; }
+  .t2 h3, .t2 .brand span, .t2 .sec, .t2 .tile b, .t2 .story b { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; }
+  .t2 .brand span { font-size: 1.35rem; letter-spacing: -.02em; }
+  .t2 .lang { background: #fff; border: 2.5px solid #111; border-radius: 10px; box-shadow: 2px 2px 0 #111; font-weight: 600; }
+  .t2 .hero { background: #ff5a36; color: #111; border: 3px solid #111; border-radius: 18px; box-shadow: 6px 6px 0 #111; }
+  .t2 .hero h3 { font-size: 1.75rem; line-height: 1; text-transform: uppercase; letter-spacing: -.02em; }
+  .t2 .hero p { font-weight: 500; }
+  .t2 .hero .sticker { position: absolute; right: -8px; top: -8px; background: #ffc21a; border: 3px solid #111; border-radius: 50%; width: 64px; height: 64px; display: grid; place-items: center; font: 800 .62rem/1.05 'Bricolage Grotesque'; text-align: center; transform: rotate(14deg); }
+  .t2 .btn { border: 2.5px solid #111; border-radius: 10px; font-weight: 600; box-shadow: 3px 3px 0 #111; }
+  .t2 .btn.a { background: #fff; } .t2 .btn.b { background: #ffc21a; }
+  .t2 .sec { font-size: 1.15rem; text-transform: uppercase; }
+  .t2 .tile { background: #fff; border: 2.5px solid #111; border-radius: 14px; box-shadow: 4px 4px 0 #111; }
+  .t2 .tile:nth-child(1) { transform: rotate(-1.5deg); } .t2 .tile:nth-child(2) { transform: rotate(1.2deg); }
+  .t2 .tile:nth-child(3) { transform: rotate(1deg); } .t2 .tile:nth-child(4) { transform: rotate(-1deg); }
+  .t2 .tile .ti { border: 2.5px solid #111; border-radius: 10px; }
+  .t2 .c1 { background: #ffc21a; } .t2 .c2 { background: #ff8fab; } .t2 .c3 { background: #7fd6ff; } .t2 .c4 { background: #00c2a8; }
+  .t2 .tile small, .t2 .story small { color: #333; }
+  .t2 .story { background: #b79cff; border: 2.5px solid #111; border-radius: 14px; box-shadow: 4px 4px 0 #111; }
+  .t2 .story .ti { background: #fff; border: 2.5px solid #111; border-radius: 50%; }
+  .t2 .nav { background: #111; }
+  .t2 .nav a { color: #bbb; }
+  .t2 .nav a.on { color: #111; background: #ffc21a; border-radius: 10px; margin: 0 3px; font-weight: 600; }
+
+  /* ---------- 3. Warm Notebook ---------- */
+  .t3 { background: #fbf6ee radial-gradient(#e6dccb 1px, transparent 1.2px) 0 0 / 16px 16px; color: #2e2a26; font-family: 'Lexend', sans-serif; }
+  .t3 h3, .t3 .brand span, .t3 .sec, .t3 .story b { font-family: 'Fraunces', serif; font-weight: 600; }
+  .t3 .tile b { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1rem; }
+  .t3 .brand span { font-size: 1.35rem; }
+  .t3 .lang { border: 1.5px solid #2e2a26; border-radius: 6px; background: #fbf6ee; }
+  .t3 .hero { background: #fffdf8; border: 1.5px solid #e8dccb; border-radius: 4px; box-shadow: 0 2px 0 #e8dccb; }
+  .t3 .hero::before { content: ''; position: absolute; top: -6px; left: 50%; width: 80px; height: 22px; margin-left: -40px; background: #e0a45899; transform: rotate(-3deg); }
+  .t3 .hero h3 { font-size: 1.6rem; line-height: 1.1; }
+  .t3 .hero h3 em { font-style: italic; color: #c8553d; }
+  .t3 .squiggle { display: block; width: 120px; height: 8px; margin: -4px 0 10px; }
+  .t3 .btn { border-radius: 6px; font-weight: 500; }
+  .t3 .btn.a { background: #c8553d; color: #fff; border: 0; }
+  .t3 .btn.b { background: transparent; color: #2e2a26; border: 1.5px solid #2e2a26; }
+  .t3 .sec { font-size: 1.15rem; font-style: italic; }
+  .t3 .tile { background: #fffdf8; border: 1.5px solid #e8dccb; border-radius: 4px; }
+  .t3 .tile .ti { border-radius: 50%; color: #fff; }
+  .t3 .c1 { background: #c8553d; } .t3 .c2 { background: #e0a458; } .t3 .c3 { background: #6b8f71; } .t3 .c4 { background: #5b7c99; }
+  .t3 .tile small, .t3 .story small { color: #6d655c; }
+  .t3 .story { background: #6b8f71; color: #fff; border-radius: 4px; }
+  .t3 .story small { color: #e6efe7; }
+  .t3 .story .ti { background: #fbf6ee; color: #6b8f71; border-radius: 50%; }
+  .t3 .nav { background: #fffdf8; border-top: 1.5px solid #e8dccb; }
+  .t3 .nav a { color: #9a8f82; }
+  .t3 .nav a.on { color: #c8553d; font-weight: 600; }
+  .t3 .nav a.on span { text-decoration: underline wavy #c8553d; text-underline-offset: 3px; }
+
+  /* ---------- 4. Night Flight ---------- */
+  .t4 { background: radial-gradient(1px 1px at 20% 12%, #fff9, transparent), radial-gradient(1px 1px at 80% 22%, #fff8, transparent), radial-gradient(1.5px 1.5px at 60% 8%, #fffa, transparent), radial-gradient(1px 1px at 35% 30%, #fff6, transparent), linear-gradient(#0e1430, #1a1f4a); color: #e9ecff; font-family: 'DM Sans', sans-serif; }
+  .t4 h3, .t4 .brand span, .t4 .sec, .t4 .tile b, .t4 .story b { font-family: 'Outfit', sans-serif; font-weight: 700; }
+  .t4 .brand span { font-size: 1.3rem; }
+  .t4 .lang { border-radius: 999px; border: 1px solid #ffffff33; color: #e9ecff; background: #ffffff10; }
+  .t4 .hero { background: linear-gradient(140deg, #23295f, #2d1f5e); border: 1px solid #ffffff1f; border-radius: 24px; }
+  .t4 .hero .moon { position: absolute; right: -38px; top: -38px; width: 100px; height: 100px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff6cf, #ffd36b 60%, #ffd36b00 70%); opacity: .9; }
+  .t4 .hero h3 { font-size: 1.6rem; line-height: 1.1; }
+  .t4 .hero h3 em { font-style: normal; background: linear-gradient(90deg, #5ef2c2, #7cc4ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .t4 .hero p { color: #b9c0ea; }
+  .t4 .btn { border-radius: 999px; font-weight: 700; }
+  .t4 .btn.a { background: #5ef2c2; color: #0e1430; border: 0; }
+  .t4 .btn.b { background: transparent; color: #e9ecff; border: 1px solid #ffffff44; }
+  .t4 .sec { font-size: 1.05rem; }
+  .t4 .tile { background: #ffffff0c; border: 1px solid #ffffff1a; border-radius: 18px; }
+  .t4 .tile .ti { border-radius: 12px; }
+  .t4 .c1 { background: #5ef2c222; color: #5ef2c2; } .t4 .c2 { background: #ff7a8a22; color: #ff7a8a; }
+  .t4 .c3 { background: #7cc4ff22; color: #7cc4ff; } .t4 .c4 { background: #ffd36b22; color: #ffd36b; }
+  .t4 .tile small, .t4 .story small { color: #9aa2d6; }
+  .t4 .story { background: linear-gradient(90deg, #ff7a8a33, #7cc4ff22); border: 1px solid #ffffff22; border-radius: 18px; }
+  .t4 .story .ti { background: #ff7a8a; color: #0e1430; border-radius: 50%; }
+  .t4 .nav { background: #0b1028; border-top: 1px solid #ffffff14; }
+  .t4 .nav a { color: #6f78b0; }
+  .t4 .nav a.on { color: #5ef2c2; font-weight: 700; }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>AloCrew: style templates</h1>
+  <p>Same home screen, four different personalities. Each uses its own color palette, its own fonts, and custom-drawn icons instead of emoji. Pick one, or mix and match (for example, the colors of one with the fonts of another).</p>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 7h6"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.5 8.3l5 7.4"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9-9.3C1.9 7.3 4.2 4 7.6 4c2 0 3.4 1.1 4.4 2.6C13 5.1 14.4 4 16.4 4c3.4 0 5.7 3.3 4.6 6.7C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+</svg>
+
+<div class="wall" id="wall"></div>
+
+<template id="screen">
+  <div class="bar">
+    <div class="brand"><img src="../assets/icon.svg" alt=""><span>AloCrew</span></div>
+    <span class="lang"><svg class="ico" style="width:12px;height:12px;vertical-align:-2px"><use href="#i-globe"/></svg> ES</span>
+  </div>
+  <div class="scroll">
+    <div class="hero">
+      <!--DECOR-->
+      <h3><!--HEADLINE--></h3>
+      <!--UNDER-->
+      <p>A safe place for kids and teens with alopecia to learn, find help nearby, and meet others who totally get it.</p>
+      <div class="btns"><span class="btn a"><svg class="ico" style="width:16px;height:16px"><use href="#i-book"/></svg> Read my Story</span><span class="btn b">Join the crew</span></div>
+    </div>
+    <div class="sec">Where do you want to go?</div>
+    <div class="tiles">
+      <div class="tile"><div class="ti c1"><svg class="ico"><use href="#i-book"/></svg></div><b>Learn</b><small>What alopecia is, myths and facts, and a quiz.</small></div>
+      <div class="tile"><div class="ti c2"><svg class="ico"><use href="#i-pill"/></svg></div><b>Treatments</b><small>What's approved for your age.</small></div>
+      <div class="tile"><div class="ti c3"><svg class="ico"><use href="#i-compass"/></svg></div><b>Your journey</b><small>Tips for every phase.</small></div>
+      <div class="tile"><div class="ti c4"><svg class="ico"><use href="#i-pin"/></svg></div><b>Help nearby</b><small>Groups, grants, and school rights.</small></div>
+    </div>
+    <div class="story"><div class="ti"><svg class="ico"><use href="#i-heart"/></svg></div><div><b>Read my Story</b><small>A real kid's journey, in his own words.</small></div></div>
+  </div>
+  <nav class="nav">
+    <a class="on"><svg class="ico"><use href="#i-home"/></svg><span>Home</span></a>
+    <a><svg class="ico"><use href="#i-book"/></svg><span>Learn</span></a>
+    <a><svg class="ico"><use href="#i-compass"/></svg><span>Journey</span></a>
+    <a><svg class="ico"><use href="#i-pin"/></svg><span>Help</span></a>
+    <a><svg class="ico"><use href="#i-chat"/></svg><span>Crew</span></a>
+  </nav>
+</template>
+
+<script>
+  const T = [
+    { cls: 't1', name: '1 · Sunny Skies', why: 'Bright sky blue and sunshine yellow that match the balloon logo. A friendly rounded headline font with a highly readable body font designed for low vision. Cheerful but calm, and works for kids and parents.',
+      sw: ['#3aa0ff', '#ffc531', '#ff6b57', '#12355b', '#fff8e8'], fonts: 'Fredoka (headings) + Atkinson Hyperlegible (text)',
+      headline: 'You\'re more than your hair.',
+      decor: '<svg class="cloud" width="120" height="50" viewBox="0 0 120 50" style="right:-30px;top:-14px"><circle cx="30" cy="30" r="18"/><circle cx="58" cy="22" r="22"/><circle cx="88" cy="30" r="16"/><rect x="30" y="30" width="60" height="18"/></svg><svg class="cloud" width="70" height="30" viewBox="0 0 120 50" style="right:-10px;bottom:-6px"><circle cx="30" cy="30" r="18"/><circle cx="58" cy="22" r="22"/><circle cx="88" cy="30" r="16"/><rect x="30" y="30" width="60" height="18"/></svg>' },
+    { cls: 't2', name: '2 · Sticker Club', why: 'Bold outlines, chunky hard shadows and slightly tilted "sticker" cards, like a scrapbook. Loud, confident and very teen-friendly. This is the most distinctive and least "app template" of the four.',
+      sw: ['#ff5a36', '#ffc21a', '#00c2a8', '#b79cff', '#111111'], fonts: 'Bricolage Grotesque (headings) + Lexend (text)',
+      headline: 'More than your hair.',
+      decor: '<div class="sticker">YOU\'RE<br>NOT<br>ALONE</div>' },
+    { cls: 't3', name: '3 · Warm Notebook', why: 'Dotted journal paper, a strip of tape, hand-drawn squiggles and earthy colors. It feels personal and handmade, like a diary, which fits "Read my Story". Calming for parents and older teens.',
+      sw: ['#c8553d', '#e0a458', '#6b8f71', '#5b7c99', '#fbf6ee'], fonts: 'Fraunces (headings) + Lexend (text)',
+      headline: 'You\'re <em>more</em> than your hair.',
+      under: '<svg class="squiggle" viewBox="0 0 120 8"><path d="M2 5 Q 12 0, 22 5 T 42 5 T 62 5 T 82 5 T 102 5 T 118 5" fill="none" stroke="#e0a458" stroke-width="2.5" stroke-linecap="round"/></svg>' },
+    { cls: 't4', name: '4 · Night Flight', why: 'A deep night sky with stars, a glowing moon and bright mint and coral accents. It feels cool and grown-up, which appeals strongly to teens. A dark theme is also easier on the eyes at night.',
+      sw: ['#0e1430', '#5ef2c2', '#ff7a8a', '#7cc4ff', '#ffd36b'], fonts: 'Outfit (headings) + DM Sans (text)',
+      headline: 'You\'re <em>more</em> than your hair.',
+      decor: '<div class="moon"></div>' }
+  ];
+  const tpl = document.getElementById('screen').innerHTML;
+  const wall = document.getElementById('wall');
+  T.forEach((t) => {
+    const col = document.createElement('div');
+    col.className = 'col';
+    col.innerHTML = `<h2>${t.name}</h2><p class="why">${t.why}</p>
+      <div class="swatches">${t.sw.map((c) => `<span style="background:${c}" title="${c}"></span>`).join('')}</div>
+      <div class="fonts">Fonts: ${t.fonts}</div>
+      <div class="phone ${t.cls}">${tpl.replace('<!--HEADLINE-->', t.headline).replace('<!--DECOR-->', t.decor || '').replace('<!--UNDER-->', t.under || '')}</div>`;
+    wall.appendChild(col);
+  });
+</script>
+</body>
+</html>

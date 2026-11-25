@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AloCrew Logo Round 2</title>
+<style>
+  body { margin: 0; padding: 24px 16px; background: #fbf8ff; color: #241d45; font-family: system-ui, sans-serif; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .opt { background: #fff; border: 1px solid #e6defa; border-radius: 20px; padding: 18px; }
+  .opt h2 { margin: 0 0 4px; font-size: 1.1rem; }
+  .opt p { margin: 0 0 12px; color: #5b5480; font-size: .9rem; }
+  .sizes { display: flex; align-items: end; gap: 12px; }
+  .dark { background: #15112a; border-radius: 12px; padding: 10px; display: flex; gap: 10px; align-items: end; margin-top: 10px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c4ee3"/><stop offset=".6" stop-color="#a35cf0"/><stop offset="1" stop-color="#ff7aa8"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b8def"/><stop offset="1" stop-color="#a35cf0"/>
+    </linearGradient>
+
+    <!-- 1. Kite -->
+    <symbol id="kite" viewBox="0 0 128 128">
+      <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+      <path d="M68 92 C 60 104, 44 104, 34 98 C 26 94, 18 100, 14 110" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-opacity=".85"/>
+      <path d="M44 100 l-6 -6 -2 9z M44 100 l6 6 2 -9z" fill="#ffc93c"/>
+      <path d="M26 98 l-5 -6 -2 8z M26 98 l5 6 2 -8z" fill="#2bd4b0"/>
+      <g transform="rotate(14 70 52)">
+        <path d="M70 12 L70 50 L42 50 Z" fill="#ffc93c"/>
+        <path d="M70 12 L98 50 L70 50 Z" fill="#ff8fb5"/>
+        <path d="M42 50 L70 50 L70 92 Z" fill="#2bd4b0"/>
+        <path d="M70 50 L98 50 L70 92 Z" fill="#5fb3ff"/>
+        <path d="M70 12 L98 50 L70 92 L42 50 Z" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M70 12 V92 M42 50 H98" stroke="#fff" stroke-width="2.5"/>
+        <circle cx="62" cy="58" r="2.6" fill="#241d45"/><circle cx="78" cy="58" r="2.6" fill="#241d45"/>
+        <path d="M62 66 q8 6 16 0" fill="none" stroke="#241d45" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </symbol>
+
+    <!-- 2. Paper plane with heart loop -->
+    <symbol id="plane" viewBox="0 0 128 128">
+      <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+      <path d="M14 108 C 30 104, 40 94, 44 82 C 48 70, 36 62, 30 70 C 24 78, 38 86, 50 80 C 66 72, 74 58, 84 46"
+            fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9" />
+      <g transform="translate(96 32) rotate(-35)">
+        <path d="M-26 6 L30 0 L-26 -14 L-16 -2 Z" fill="#fff"/>
+        <path d="M-16 -2 L30 0 L-22 16 Z" fill="#e5dcff"/>
+        <path d="M-16 -2 L30 0 L-12 4 Z" fill="#c7b8ff"/>
+      </g>
+      <path d="M22 26 l2 5.5 5.5 2-5.5 2-2 5.5-2-5.5-5.5-2 5.5-2z" fill="#ffd34d"/>
+    </symbol>
+
+    <!-- 3. Hot-air balloon crew -->
+    <symbol id="balloon" viewBox="0 0 128 128">
+      <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+      <circle cx="26" cy="30" r="8" fill="#fff" fill-opacity=".25"/><circle cx="34" cy="28" r="10" fill="#fff" fill-opacity=".25"/>
+      <path d="M64 14 C 92 14, 104 36, 98 56 C 94 70, 80 80, 74 86 L54 86 C 48 80, 34 70, 30 56 C 24 36, 36 14, 64 14 Z" fill="#ffc93c"/>
+      <path d="M64 14 C 54 30, 52 60, 58 86 L70 86 C 76 60, 74 30, 64 14 Z" fill="#ff8fb5"/>
+      <path d="M64 14 C 40 22, 34 52, 46 80 L52 84 C 46 58, 50 30, 64 14 Z M64 14 C 88 22, 94 52, 82 80 L76 84 C 82 58, 78 30, 64 14 Z" fill="#2bd4b0"/>
+      <path d="M56 86 L54 96 M72 86 L74 96" stroke="#fff" stroke-width="2.5"/>
+      <rect x="48" y="96" width="32" height="18" rx="5" fill="#fff6e9"/>
+      <g fill="#241d45"><circle cx="56" cy="102" r="1.6"/><circle cx="64" cy="102" r="1.6"/><circle cx="72" cy="102" r="1.6"/></g>
+      <path d="M53 107 q3 2.4 6 0 M61 107 q3 2.4 6 0 M69 107 q3 2.4 6 0" fill="none" stroke="#241d45" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<h1 style="margin:0 0 12px;font-size:1.5rem">AloCrew logo, round 2</h1>
+<div class="opt" style="border:3px solid #6c4ee3;margin-bottom:18px">
+  <h2>✅ Chosen: Balloon crew (refined)</h2>
+  <p>Three friends with different skin tones rising together in a hot-air balloon. File: <code>assets/icon.svg</code></p>
+  <div class="sizes"><img src="../assets/icon.svg" width="192" height="192" alt=""><img src="../assets/icon.svg" width="128" height="128" alt=""><img src="../assets/icon.svg" width="64" height="64" alt=""><img src="../assets/icon.svg" width="32" height="32" alt=""><img src="../assets/icon.svg" width="16" height="16" alt=""></div>
+  <div class="dark"><img src="../assets/icon.svg" width="64" height="64" alt=""><img src="../assets/icon.svg" width="32" height="32" alt=""></div>
+  <p style="margin-top:14px">Wordmark: <code>assets/logo-wordmark.svg</code></p>
+  <img src="../assets/logo-wordmark.svg" alt="AloCrew – Soaring past kids and teen alopecia" style="width:100%;max-width:420px">
+</div>
+<div class="grid">
+  <div class="opt"><h2>1 · Smiling kite</h2><p>A bright kite with a happy face, flying high on its tail. It's playful, joyful and simple.</p>
+    <div class="sizes"><svg width="128" height="128"><use href="#kite"/></svg><svg width="64" height="64"><use href="#kite"/></svg><svg width="32" height="32"><use href="#kite"/></svg><svg width="16" height="16"><use href="#kite"/></svg></div>
+    <div class="dark"><svg width="64" height="64"><use href="#kite"/></svg><svg width="32" height="32"><use href="#kite"/></svg></div></div>
+  <div class="opt"><h2>2 · Paper plane & heart</h2><p>A paper plane taking off, leaving a heart-shaped loop behind it. It's about soaring with love behind you.</p>
+    <div class="sizes"><svg width="128" height="128"><use href="#plane"/></svg><svg width="64" height="64"><use href="#plane"/></svg><svg width="32" height="32"><use href="#plane"/></svg><svg width="16" height="16"><use href="#plane"/></svg></div>
+    <div class="dark"><svg width="64" height="64"><use href="#plane"/></svg><svg width="32" height="32"><use href="#plane"/></svg></div></div>
+  <div class="opt"><h2>3 · Balloon crew</h2><p>Three friends rising together in a hot-air balloon. It's about the crew and the adventure.</p>
+    <div class="sizes"><svg width="128" height="128"><use href="#balloon"/></svg><svg width="64" height="64"><use href="#balloon"/></svg><svg width="32" height="32"><use href="#balloon"/></svg><svg width="16" height="16"><use href="#balloon"/></svg></div>
+    <div class="dark"><svg width="64" height="64"><use href="#balloon"/></svg><svg width="32" height="32"><use href="#balloon"/></svg></div></div>
+</div>
+</body>
+</html>
