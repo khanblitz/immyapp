@@ -12,7 +12,7 @@ IMMY.config = {
   // DEMO ONLY: PIN to open moderator mode (Community → profile) and Emaad's story editor.
   // Client-side PINs are NOT secure. In production, use real moderator and editor accounts on the server.
   modPin: '2468',
-  storyEditPin: '1234',
+  storyEditPin: '4044',
   // Last date the resource links were checked.
   resourcesCheckedOn: 'November 2026'
 };

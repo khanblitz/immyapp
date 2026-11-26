@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-11-26T23:53:33.482Z",
+  "updates": [],
+  "en": {
+    "tagline": "My hair changed. I didn't.",
+    "intro": "Hi! I have alopecia areata. I'm sharing my story because when it started, I didn't know a single other kid like me. Now I know there are millions of us, and I want you to know you're not alone either.",
+    "chapters": [
+      {
+        "icon": "🔍",
+        "title": "The first patch",
+        "age": "It started off small",
+        "text": "When I was in class one afternoon in 9th grade, I ran my fingers through the back of my hair. When I took my hands out, tens of hairs were stuck between my fingers. I went through my hair again and the same amount came out. When I went home and tried to tell my mom, she couldn't find the spot with the hair loss. I brushed the situation off, until the patch ended up bigger days later and more visible.",
+        "feeling": "I was so confused. Was I using a faulty shampoo, or was I not shampooing enough? Was my hair too long to the point it was falling out?"
+      },
+      {
+        "icon": "🩺",
+        "title": "Getting a name for it",
+        "age": "The first doctors visit",
+        "text": "My family doctor had first told my family it was a specific fungal infection which had caused the patches and hair loss, which made perfect sense at the time, since I had hair loss in only one patch and not everywhere. I was given medication for the diagnosed fungal infection, but nothing had changed with the patch of hair loss. ",
+        "feeling": "I was relieved and slightly hopeful that we had found the \"cause\" to my hair loss, but I was anxious for when it would go away."
+      },
+      {
+        "icon": "🧩",
+        "age": "The real diagnosis",
+        "title": "Facing the truth",
+        "text": "After 2-3 weeks of no real results from the fungal treatment, I was horrified to discover that the hair loss had spread to the sides of my head, where you would part your hair. After returning to the family doctor, we were sent to a \"dermatologist\" (a hair and skin doctor). After many questions about how it started, she used her equipment to take a proper look, and told us it was Alopecia Areata.\n\nShe explained that my immune system that is meant to fight off germs and other unhealthy cells, is mistakenly fighting my hair follicle cells, and bothering my hair growth. She told me that is not my fault that this is happening, it won't spread to others, and the roots of my hair are still alive.",
+        "feeling": "I was really scared to hear that it was Alopecia and I didn't know what to do since it was all out of my control."
+      },
+      {
+        "icon": "🌧️",
+        "title": "The hard times",
+        "age": "When it spread",
+        "text": "The patches kept spreading and became bigger. My hair started to look greasy and thinner. Lots of hairs would be on my pillow when I woke up and in the shower. Some people at my school started noticing, but some of my friends would try and help fix it to look better. To avoid people from always looking, I would wear hats to cover my head at school.",
+        "feeling": "I was really upset that this was only happening to me. At this time, I was able to see who really were my friends at the time and who I should avoid. Thankfully I had many friends and teacher who were understanding of what was going on."
+      },
+      {
+        "icon": "💊",
+        "title": "Trying treatments",
+        "age": "The rollercoaster",
+        "text": "After revisiting my dermatologist I was open to taking treatment to try and help grow hair back. I tried some creams and some hair came back fuzzy and white. Then later I tried some shots in my scalp (they were not as painful as it sounds). \n\nOver the span of a few months, I had very significant growth in my hair and only very few spots were left near the back and sides before I had a full head of hair again. But I slowly noticed that it wasn't growing anymore, and a lot of the regrown hair was falling out again. It was so crushing to see all efforts towards regrowing my hair gone.",
+        "feeling": "Every time hair grew I got excited and hopeful, but every time it fell out again I felt crushed. This period of time was such a rollercoaster of trying new things."
+      },
+      {
+        "icon": "🌱",
+        "title": "Where I am now",
+        "age": "Still going",
+        "text": "My alopecia still comes and goes. Some months I have lots of hair, some months it's more patchy. Even if much doesn't change, I have tools now: people to talk to, and a family that has my back. Alopecia is part of my story, but it isn't the whole story.",
+        "feeling": "The most important part is regardless with how my condition is, I stay true to myself and others, and I don't let this get in the way of the important things in my life."
+      }
+    ],
+    "lessons": [
+      "Alopecia is not your fault.",
+      "Talking to anybody you trust makes the heavy stuff lighter.",
+      "You can represent yourself however you choose to.",
+      "Having the right people around you truly makes a difference.",
+      "Don't let your condition or anyone else define you. Remember: you have alopecia, alopecia doesn't have you."
+    ],
+    "message": "If you're in a similar position as I was, I want you to know it gets easier. Not always because your hair does what you want, but because you get stronger as a person, and you find your people. — Emaad"
+  }
+}
