@@ -20,7 +20,7 @@ IMMY.routes = IMMY.routes || {};
     const F = IMMY.doctors.forDoctors;
     render(`
       <div class="no-print">${back('#/doctors', 'Doctors')}<button class="btn soft small" onclick="window.print()" style="margin-bottom:12px">🖨️ Print this page</button></div>
-      <section class="hero" style="background:linear-gradient(135deg,#2bb59a,#3b9bf0)">
+      <section class="hero hero-slate">
         <p style="margin:0;font-weight:800">For dermatologists, pediatricians & psychologists</p>
         <h1>Help kids with alopecia feel less alone</h1>
         <p>AloCrew is a free app that gives kids, teens, and families trusted information, local support, and a safe community. We're inviting doctors to make sure every word is accurate.</p>
@@ -59,7 +59,7 @@ IMMY.routes = IMMY.routes || {};
     const S = IMMY.schools;
     render(`
       <div class="no-print">${back('#/schools', 'AloCrew for Schools')}<button class="btn soft small" onclick="window.print()" style="margin-bottom:12px">🖨️ Print this page</button></div>
-      <section class="hero" style="background:linear-gradient(135deg,#3b9bf0,#6c4ee3)">
+      <section class="hero hero-clay">
         <p style="margin:0;font-weight:800">For principals, counselors, nurses & PTAs</p>
         <h1>Make your school a safe place for every student</h1>
         <p>Students with alopecia face staring, teasing, and dress-code battles on top of a medical condition. AloCrew gives your staff free, ready-to-use tools to help.</p>

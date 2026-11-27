@@ -31,7 +31,7 @@ IMMY.reviewBadge = function (pageId) {
     const dir = D.directory.filter((d) => !st || d.state === st);
     render(`
       ${back('#/home', 'Home')}
-      <section class="hero" style="background:linear-gradient(135deg,#2bb59a,#3b9bf0)">
+      <section class="hero hero-slate">
         <p style="margin:0;font-weight:800">Doctors & experts</p>
         <h1>Ask a Dermatologist 🩺</h1>
         <p>Answers to the questions families ask most, plus doctors who care for kids with alopecia.</p>

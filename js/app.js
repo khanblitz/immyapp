@@ -48,6 +48,7 @@
   }
   function render(html, tab) {
     $main.innerHTML = `<div class="view">${html}</div>`;
+    if (IMMY.iconify) IMMY.iconify($main);
     document.querySelectorAll('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === tab));
     window.scrollTo(0, 0);
   }
@@ -115,9 +116,9 @@
       </section>
 
       <h2>Where do you want to go?</h2>
-      <div class="grid grid-2">
-        <a class="card tint-brand" href="#/learn"><span class="emoji">📚</span><h3>Learn about alopecia</h3><p class="muted">What it is, myths vs. facts, and a fun quiz.</p></a>
-        <a class="card tint-sun" href="#/treatments"><span class="emoji">💊</span><h3>Treatments</h3><p class="muted">Creams, shots, new pills, wigs, and what's approved for your age.</p></a>
+      <div class="grid grid-feature">
+        <a class="card featured tint-brand" href="#/learn"><span class="emoji">📚</span><h3>Learn about alopecia</h3><p class="muted">What it is, myths vs. facts, and a fun quiz.</p></a>
+        <a class="card featured tint-sun" href="#/treatments"><span class="emoji">💊</span><h3>Treatments</h3><p class="muted">Creams, shots, new pills, wigs, and what's approved for your age.</p></a>
         <a class="card tint-pink" href="#/journey"><span class="emoji">🧭</span><h3>Your journey</h3><p class="muted">Tips for each phase, from the first spot to living proud.</p></a>
         <a class="card tint-mint" href="#/help"><span class="emoji">📍</span><h3>Help in your state</h3><p class="muted">Support groups, government programs, and school rights.</p></a>
         <a class="card tint-sky" href="#/money"><span class="emoji">💰</span><h3>Money help & grants</h3><p class="muted">Medicaid, tax savings, free wigs, and medicine assistance.</p></a>
@@ -156,10 +157,10 @@
     const fmtUp = (d) => new Date(d + 'T12:00').toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' });
     render(`
       ${back('#/home', 'Home')}
-      <section class="hero" style="background:linear-gradient(135deg,#2bb59a,#3b9bf0 60%,#6c4ee3)">
+      <section class="hero hero-sage">
         <p style="margin:0;font-weight:800">A real story</p>
         <h1>Read my Story</h1>
-        <p class="ugc" style="font-size:1.2rem;font-family:'Baloo 2'">"${esc(s.tagline)}"</p>
+        <p class="ugc" style="font-size:1.3rem;font-family:var(--font-head);font-style:italic">"${esc(s.tagline)}"</p>
       </section>
       ${s.hasLocalChanges ? `<div class="callout warn"><p>👀 You're seeing changes saved on this device. <a href="#/story/edit">Publish them</a> so everyone can see them.</p></div>` : ''}
       <p class="ugc" style="margin-top:20px;font-size:1.1rem">${esc(s.intro)}</p>

@@ -1,8 +1,8 @@
 // Offline cache so the learning content works without internet.
-const CACHE = 'immy-v6';
+const CACHE = 'immy-v11';
 const ASSETS = [
   './', './index.html', './css/styles.css', './manifest.webmanifest', './assets/icon.svg', './assets/logo-wordmark.svg',
-  './js/config.js', './js/app.js', './js/community.js', './js/safety.js', './js/tracker.js',
+  './js/config.js', './js/icons.js', './js/app.js', './js/community.js', './js/safety.js', './js/tracker.js',
   './js/data/content.js', './js/data/states.js', './js/data/money.js',
   './js/data/schools.js', './js/data/doctors.js', './js/data/letters.js',
   './js/views/schools.js', './js/views/doctors.js', './js/views/letters.js',

@@ -15,7 +15,7 @@ IMMY.routes = IMMY.routes || {};
     const pledges = store.get(PLEDGE_KEY, []);
     render(`
       ${back('#/home', 'Home')}
-      <section class="hero" style="background:linear-gradient(135deg,#3b9bf0,#6c4ee3 60%,#a35cf0)">
+      <section class="hero hero-clay">
         <p style="margin:0;font-weight:800">For teachers, nurses & counselors</p>
         <h1>AloCrew for Schools 🏫</h1>
         <p>${esc(S.intro)}</p>
