@@ -1,7 +1,10 @@
 // Offline cache so the learning content works without internet.
-const CACHE = 'immy-v11';
+const CACHE = 'immy-v12';
 const ASSETS = [
-  './', './index.html', './css/styles.css', './manifest.webmanifest', './assets/icon.svg', './assets/logo-wordmark.svg',
+  './', './index.html', './css/fonts.css', './css/styles.css',
+  './assets/fonts/lexend-normal-latin.woff2', './assets/fonts/lexend-normal-latin-ext.woff2',
+  './assets/fonts/fraunces-normal-latin.woff2', './assets/fonts/fraunces-normal-latin-ext.woff2',
+  './assets/fonts/fraunces-italic-latin.woff2', './assets/fonts/fraunces-italic-latin-ext.woff2', './manifest.webmanifest', './assets/icon.svg', './assets/logo-wordmark.svg',
   './js/config.js', './js/icons.js', './js/app.js', './js/community.js', './js/safety.js', './js/tracker.js',
   './js/data/content.js', './js/data/states.js', './js/data/money.js',
   './js/data/schools.js', './js/data/doctors.js', './js/data/letters.js',

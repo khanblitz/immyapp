@@ -9,6 +9,10 @@ IMMY.config = {
   appUrl: '',
   // Where doctors and schools send partnership requests. Leave empty to hide email buttons.
   contactEmail: '',
+  // The community (chats, forums, meetups) stays closed and shows a "coming soon" page
+  // until it has a real server, real moderators and verified parental consent (COPPA).
+  // Set to true only on a local copy to try the demo.
+  communityOpen: false,
   // DEMO ONLY: PIN to open moderator mode (Community → profile) and Emaad's story editor.
   // Client-side PINs are NOT secure. In production, use real moderator and editor accounts on the server.
   modPin: '2468',

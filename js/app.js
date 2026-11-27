@@ -111,7 +111,7 @@
         <p>AloCrew is a safe place for kids and teens with alopecia to learn, find help nearby, and meet others who totally get it.</p>
         <div class="row">
           <a class="btn" href="#/story">📖 Read my Story</a>
-          <a class="btn ghost" href="#/community">Join the community</a>
+          <a class="btn ghost" href="#/community">${IMMY.config.communityOpen ? 'Join the community' : 'Community: coming soon'}</a>
         </div>
       </section>
 
@@ -122,7 +122,7 @@
         <a class="card tint-pink" href="#/journey"><span class="emoji">🧭</span><h3>Your journey</h3><p class="muted">Tips for each phase, from the first spot to living proud.</p></a>
         <a class="card tint-mint" href="#/help"><span class="emoji">📍</span><h3>Help in your state</h3><p class="muted">Support groups, government programs, and school rights.</p></a>
         <a class="card tint-sky" href="#/money"><span class="emoji">💰</span><h3>Money help & grants</h3><p class="muted">Medicaid, tax savings, free wigs, and medicine assistance.</p></a>
-        <a class="card" href="#/community/meetups"><span class="emoji">🎉</span><h3>Local meetups</h3><p class="muted">Park days, bowling, and virtual chats near you.</p></a>
+        <a class="card" href="#/community/meetups"><span class="emoji">🎉</span><h3>Local meetups</h3><p class="muted">${IMMY.config.communityOpen ? 'Park days, bowling, and virtual chats near you.' : 'Coming soon: family meetups near you, checked by moderators.'}</p></a>
       </div>
 
       <h2>Handy tools</h2>
@@ -403,11 +403,12 @@
       ${wig ? `<div class="callout mint"><p><b>💇 Wig coverage law:</b> ${esc(wig)}</p></div>` :
         `<div class="callout"><p><b>💇 Wig coverage:</b> ${esc(st.name)} isn't on our list of states that require insurers to cover wigs, but your plan might still cover a "cranial prosthesis." It's worth asking. You can also <a href="#/money">see free wig programs</a>.</p></div>`}
 
+      ${!IMMY.config.communityOpen ? `<div class="callout"><p>Local family chats and meetups on AloCrew are coming soon. For now, the support groups and programs below are the best places to start.</p></div>` : `
       <h2>💬 ${esc(st.name)} on AloCrew</h2>
       <div class="grid grid-2">
         <a class="card tint-brand" href="#/community/room/state-${code}"><span class="emoji">📍</span><h3>${esc(st.name)} Families chat</h3><p class="muted small">Connect with local parents and plan meetups. (Parents & adults)</p></a>
         <a class="card tint-pink" href="#/community/meetups?state=${code}"><span class="emoji">🎉</span><h3>Meetups (${ups.length})</h3><p class="muted small">${ups.length ? esc(ups[0].title) + ' · ' + esc(fmtDate(ups[0].date).m + ' ' + fmtDate(ups[0].date).d) : 'No meetups yet. Be the first to host one!'}</p></a>
-      </div>
+      </div>`}
 
       ${local.length ? `<h2>🏡 Local groups</h2><div class="card">${local.map((g) => `
         <div class="resource"><div class="ricon">🤝</div><div><h4>${esc(g.name)}</h4><p>${esc(g.city)} · ${esc(g.type)}${g.meets ? ' · ' + esc(g.meets) : ''}</p>${g.link ? ext(g.link, 'Learn more') : ''}</div></div>`).join('')}</div>` : ''}
@@ -457,6 +458,37 @@
   }
 
   // ---------- Community ----------
+  // Shown instead of the community until it has a real server, moderators and parental consent.
+  function viewCommunitySoon() {
+    render(`
+      <section class="hero">
+        <p class="hero-tag">Coming soon</p>
+        <h1>The AloCrew community</h1>
+        <p>We're building a safe place to talk with other kids, teens and families who get it. It isn't open yet.</p>
+      </section>
+
+      <h2>What's coming</h2>
+      <div class="grid grid-2">
+        <div class="card tint-sun"><span class="emoji">🧸</span><h3>Rooms for your age</h3><p class="muted small">Kids, teens and grown-ups will each have their own rooms.</p></div>
+        <div class="card tint-sky"><span class="emoji">🛡️</span><h3>Real moderators</h3><p class="muted small">Trained people will check posts, and personal info will be blocked.</p></div>
+        <div class="card tint-mint"><span class="emoji">🎉</span><h3>Local meetups</h3><p class="muted small">Family meetups in public places, checked by moderators before anyone sees them.</p></div>
+        <div class="card tint-brand"><span class="emoji">🔒</span><h3>Parents in charge</h3><p class="muted small">Kids under 13 will need a parent's permission before they can join.</p></div>
+      </div>
+
+      <h2>Until then</h2>
+      <div class="grid grid-3">
+        <a class="card" href="#/help"><span class="emoji">📍</span><h3>Help in your state</h3><p class="muted small">Support groups, government programs, and school rights.</p></a>
+        <a class="card" href="#/story"><span class="emoji">📚</span><h3>Read my Story</h3><p class="muted small">How one kid with alopecia got through it, chapter by chapter.</p></a>
+        <a class="card" href="#/learn"><span class="emoji">🌱</span><h3>Learn about alopecia</h3><p class="muted small">What it is, myths vs. facts, and a fun quiz.</p></a>
+      </div>
+
+      <div class="callout mint" style="margin-top:22px">
+        <p><b>Feeling down today?</b> That's okay. Visit <a href="#/learn/feelings">Big feelings are normal</a>, or talk to a trusted grown-up. If you ever feel unsafe, call or text <b>988</b>.</p>
+      </div>
+      ${footer}
+    `, 'community');
+  }
+
   function viewJoin() {
     let avatar = C.AVATARS[0];
     render(`
@@ -869,6 +901,7 @@
     const query = new URLSearchParams(qs || '');
     const parts = path.split('/').filter(Boolean);
     const [a, b, c] = parts;
+    if (!IMMY.config.communityOpen && (a === 'community' || a === 'moderation')) return viewCommunitySoon();
     switch (a) {
       case 'home': return viewHome();
       case 'story': return b === 'edit' ? IMMY.routes.storyEdit() : viewStory();
