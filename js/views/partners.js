@@ -6,7 +6,7 @@ IMMY.routes = IMMY.routes || {};
   function contact(subject) {
     const email = IMMY.config.contactEmail;
     if (email) return `<a class="btn" href="mailto:${IMMY.ui.esc(email)}?subject=${encodeURIComponent(subject)}">✉️ Get in touch</a>`;
-    return `<span class="small muted no-print notr">(Set <code>contactEmail</code> in <code>js/config.js</code> to show a contact button.)</span>`;
+    return `<a class="btn" href="#/contact">✉️ Get in touch</a>`;
   }
 
   const shared = [

@@ -27,6 +27,7 @@ IMMY.esUI = {
       'AloCrew comparte información general, no consejo médico. Habla siempre con tu médico sobre tu salud. En una emergencia llama al 911. Si estás pasando por un momento difícil, llama (marca 2 para español) o envía AYUDA por texto al',
     'Oops, we couldn\'t find that page.': 'Ups, no encontramos esa página.',
     'Go home': 'Ir al inicio',
+    'Privacy': 'Privacidad', 'Contact': 'Contacto', '✉️ Get in touch': '✉️ Contáctenos',
     // ----- Comunidad: próximamente -----
     'Coming soon': 'Próximamente',
     'The AloCrew community': 'La comunidad AloCrew',

@@ -52,7 +52,7 @@
     document.querySelectorAll('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === tab));
     window.scrollTo(0, 0);
   }
-  const footer = `<p class="footer-note">AloCrew shares general information, not medical advice. Always talk with your doctor about your health. In an emergency call 911. If you're struggling, call or text <b>988</b>.</p>`;
+  const footer = `<p class="footer-note">AloCrew shares general information, not medical advice. Always talk with your doctor about your health. In an emergency call 911. If you're struggling, call or text <b>988</b>.</p><p class="footer-links"><a href="#/privacy">Privacy</a> · <a href="#/contact">Contact</a></p>`;
 
   // ---------- reading-level toggle ----------
   const $mode = document.getElementById('modeToggle');
