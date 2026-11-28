@@ -1,5 +1,5 @@
 // Offline cache so the learning content works without internet.
-const CACHE = 'immy-v13';
+const CACHE = 'immy-v14';
 const ASSETS = [
   './', './index.html', './css/fonts.css', './css/styles.css',
   './assets/fonts/lexend-normal-latin.woff2', './assets/fonts/lexend-normal-latin-ext.woff2',

@@ -6,7 +6,7 @@ IMMY.config = {
   tagline: 'Soaring past kids and teen alopecia',
   // Public web address once the app is deployed (used for QR codes on flyers).
   // Leave empty to use the current address.
-  appUrl: '',
+  appUrl: 'https://www.alocrew.org/',
   // Where doctors and schools send partnership requests. Leave empty to hide email buttons.
   contactEmail: '',
   // The community (chats, forums, meetups) stays closed and shows a "coming soon" page
